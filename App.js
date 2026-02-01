@@ -178,7 +178,7 @@ const App = () => {
         <Text style={styles.buttonText}>Reset Game</Text>
       </TouchableOpacity>
 
-       <Text style={{fontSize:10,marginTop:50, alignSelf:'center'}}>Game by Dheeraj Pandey to Priya ❤️</Text>
+       <Text style={{fontSize:10,marginTop:50, alignSelf:'center'}}>Game by Dheeraj Pandey</Text>
     </View>
   );
 };
